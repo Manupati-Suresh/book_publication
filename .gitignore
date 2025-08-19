@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.Python
+
+# Env
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Playwright
+virtual/ # Playwright's virtual environment
+output/ # Directory for scraped content and screenshots
+workflow_states/ # Directory for workflow state JSON files
+chroma_db/ # ChromaDB persistent directory
